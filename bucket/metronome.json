@@ -1,0 +1,13 @@
+{
+    "version": "0.0.1",
+    "description": "Control plane for AI-driven delivery work",
+    "homepage": "https://github.com/playlist-tech/metronome",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/playlist-tech/metronome/releases/download/v0.0.1/metronome_0.0.1_windows_amd64.zip",
+            "hash": "0411439c18aff07d68e156ff83f39daa33e39f34aed3027289c3a08fc33d1b92"
+        }
+    },
+    "bin": "metronome.exe"
+}
